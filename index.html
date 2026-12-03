@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yasuo: The Way of the Wind | Guia de runas e setups por Hiyamoto</title>
+  <meta name="description" content="Guia pessoal de Yasuo criado por Hiyamoto: identidade do campeão, Ritmo Fatal, Determinação, fragmentos de atributos, quando usar Agilidade nos Pés e o porquê de cada escolha.">
+  <meta name="author" content="Hiyamoto">
+  <meta name="keywords" content="Yasuo, League of Legends, runas Yasuo, Ritmo Fatal, Fleet Footwork, Agilidade nos Pés, Determinação, guia Yasuo">
+  <meta name="theme-color" content="#070505">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Yasuo: The Way of the Wind">
+  <meta property="og:description" content="Guia pessoal de runas, builds e estratégias para Yasuo, criado por Hiyamoto.">
+  <meta property="og:image" content="assets/img/arte/yasuo-nightbringer.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ddragon.leagueoflegends.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <canvas id="wind" class="wind-canvas" aria-hidden="true"></canvas>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ===================== CABEÇALHO / MENU FIXO ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#topo" aria-label="Hiyamoto, Yasuo Guide. Voltar ao início">
+        <span class="brand__name">HIYA<span>MOTO</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Páginas do guia">
+        <div class="nav__group nav__group--left">
+          <a class="nav__link" href="#sobre">Sobre</a>
+          <a class="nav__link" href="runas.html">Runas</a>
+        </div>
+        <div class="nav__group nav__group--right">
+          <a class="nav__link" href="build.html">Build</a>
+          <a class="nav__link" href="matchups.html">Matchups</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="hero__art" data-fallback="">
+        <img src="assets/img/arte/yasuo-nightbringer.webp" alt="Arte do Yasuo envolto em brasas e sombras" width="1920" height="1095" fetchpriority="high">
+      </div>
+      <svg class="hero__gusts" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+        <path class="gust g1" d="M-40 420 C 220 360, 420 470, 700 380 S 1100 300, 1260 330"/>
+        <path class="gust g2" d="M-40 470 C 260 430, 520 520, 820 440 S 1120 380, 1260 400"/>
+        <path class="gust g3" d="M-40 360 C 200 300, 480 380, 760 310 S 1060 230, 1260 250"/>
+      </svg>
+
+      <div class="hero__content">
+        <p class="hero__kicker">Guia pessoal · Runas, builds e estratégias</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__name">Yasuo</span>
+          <span class="hero__sub">The Way of the Wind</span>
+        </h1>
+        <p class="hero__author"><span class="live-dot" aria-hidden="true"></span>Builds e runas do Hiyamoto</p>
+        <div class="hero__actions">
+          <a class="btn btn--ghost" href="runas.html">Ver minhas runas</a>
+          <a class="btn btn--primary" href="build.html">Ver a build</a>
+          <a class="btn btn--ghost" href="matchups.html">Ver as matchups</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#campeao" aria-label="Rolar para a identidade do campeão"><span></span></a>
+    </section>
+
+    <!-- ===================== SOBRE O HIYAMOTO ===================== -->
+    <section class="section about" id="sobre" aria-labelledby="t-sobre">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">Sobre o Hiyamoto</p>
+          <h2 class="section-head__title" id="t-sobre">Hiyamoto</h2>
+          <p class="section-head__lead">Já pegou <strong class="about__rank">Grão-Mestre</strong> em inúmeras contas.</p>
+        </header>
+
+        <ul class="about__gallery" aria-label="Provas de Grão-Mestre">
+          <li class="reveal">
+            <button class="shot glass" type="button" data-full="assets/img/sobre/perfil-hiyamoto.jpg" data-caption="Perfil hiyamoto · Solo/Duo Grão-Mestre">
+              <img src="assets/img/sobre/perfil-hiyamoto.jpg" alt="Perfil do hiyamoto no League of Legends com o elo Grão-Mestre na Solo/Duo" width="1317" height="751" loading="lazy">
+              <span class="shot__cap"><span class="badge">Grão-Mestre</span>Perfil hiyamoto · Solo/Duo</span>
+            </button>
+          </li>
+          <li class="reveal" style="--d:90ms">
+            <button class="shot glass" type="button" data-full="assets/img/sobre/gm-patrick-jane.jpg" data-caption="Promoção para Grão-Mestre · Patrick Jane #clean">
+              <img src="assets/img/sobre/gm-patrick-jane.jpg" alt="Tela de promoção para Grão-Mestre na conta Patrick Jane #clean" width="1139" height="645" loading="lazy">
+              <span class="shot__cap"><span class="badge">Grão-Mestre</span>Conta Patrick Jane #clean</span>
+            </button>
+          </li>
+          <li class="reveal" style="--d:180ms">
+            <button class="shot glass" type="button" data-full="assets/img/sobre/gm-aelicall.jpg" data-caption="Promoção para Grão-Mestre · aelicall">
+              <img src="assets/img/sobre/gm-aelicall.jpg" alt="Tela de promoção para Grão-Mestre na conta aelicall" width="1364" height="774" loading="lazy">
+              <span class="shot__cap"><span class="badge">Grão-Mestre</span>Conta aelicall</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== IDENTIDADE DO CAMPEÃO ===================== -->
+    <section class="section identity" id="campeao" aria-labelledby="t-identidade">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__eyebrow">O campeão</p>
+          <h2 class="section-head__title section-head__title--one-line" id="t-identidade">Identidade do campeão</h2>
+          <figure class="identity__quote">
+            <blockquote><p>Yasuo é um boneco agressivo, trada muito e precisa saber ser agressivo.</p></blockquote>
+            <figcaption>Hiyamoto</figcaption>
+          </figure>
+        </header>
+
+        <div class="identity__grid">
+          <article class="trait-card trait-card--strong glass reveal">
+            <header class="trait-card__head">
+              <span class="trait-card__emblem"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wind"/></svg></span>
+              <div>
+                <p class="trait-card__kicker">Onde ele brilha</p>
+                <h3 class="trait-card__title">Pontos fortes</h3>
+              </div>
+            </header>
+            <ul class="trait-list">
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-dash"/></svg>
+                <div><h4>Mobilidade</h4><p>Yasuo possui muita mobilidade, facilitando tanto o início de trocas quanto a possibilidade de escapar de situações perigosas.</p></div>
+              </li>
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wall"/></svg>
+                <div><h4>Parede de Vento</h4><p>Ele bloqueia projéteis, então no mid e bot é muito fácil de jogar contra boa parte dos campeões ranged, por conta da quantidade de matchups que possuem ataques à distância.</p></div>
+              </li>
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-blade"/></svg>
+                <div><h4>Dano inicial</h4><p>Yasuo possui bastante DPS no início do jogo. No nível 1, se você conseguir realizar uma troca e estiver próximo o suficiente para bater, é muito provável que vença.</p></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="trait-card trait-card--weak glass reveal" style="--d:120ms">
+            <header class="trait-card__head">
+              <span class="trait-card__emblem"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-crack"/></svg></span>
+              <div>
+                <p class="trait-card__kicker">Onde ele pune você</p>
+                <h3 class="trait-card__title">Pontos fracos</h3>
+              </div>
+            </header>
+            <ul class="trait-list">
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-glass"/></svg>
+                <div><h4>Fragilidade</h4><p>Ele possui a categoria de lutador, mas muitas vezes parece um assassino. É muito vulnerável e previsível.</p></div>
+              </li>
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-heart"/></svg>
+                <div><h4>Resistência</h4><p>Não tanka muito e é fácil de morrer se jogar minimamente errado.</p></div>
+              </li>
+              <li class="trait">
+                <svg class="trait__icon" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-target"/></svg>
+                <div><h4>Execução</h4><p>É necessário prestar bastante atenção para não receber dano desnecessário. Um erro de posicionamento ou uma troca mal executada pode custar a vida.</p></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__art" aria-hidden="true">
+      <img src="assets/img/arte/yasuo-riven.webp" alt="" width="1920" height="547" loading="lazy">
+    </div>
+    <div class="container site-footer__inner">
+      <div>
+        <p class="brand brand--footer"><span class="brand__name">HIYA<span>MOTO</span></span></p>
+        <p class="site-footer__note">Guia criado por <strong>Hiyamoto</strong>. Todas as runas, escolhas e explicações vêm da experiência dele jogando de Yasuo. São preferências, não regras absolutas.</p>
+      </div>
+      <nav class="site-footer__nav" aria-labelledby="t-foot-nav">
+        <p class="site-footer__navlabel" id="t-foot-nav">Navegação</p>
+        <div class="foot-links">
+          <a class="foot-link" href="#sobre">Sobre</a>
+          <a class="foot-link" href="#campeao">Campeão</a>
+          <a class="foot-link" href="runas.html">Runas</a>
+          <a class="foot-link" href="runas.html#fragmentos">Fragmentos</a>
+          <a class="foot-link" href="build.html">Build</a>
+          <a class="foot-link" href="runas.html#filosofia">Filosofia</a>
+          <a class="foot-link foot-link--accent" href="matchups.html">Matchups</a>
+        </div>
+      </nav>
+    </div>
+    <section class="container dev-credit" aria-labelledby="t-dev">
+      <p class="dev-credit__label">Quem desenvolveu este site</p>
+      <h2 class="dev-credit__title" id="t-dev">Site desenvolvido por</h2>
+      <div class="dev-credit__row">
+        <span class="dev-credit__handle">@navas.vibecode</span>
+        <a class="dev-credit__btn" href="https://www.instagram.com/navas.vibecode/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" class="dot"/></svg>
+          Instagram
+        </a>
+      </div>
+    </section>
+    <div class="container">
+      <p class="site-footer__legal">© <span id="year">2026</span> Yasuo Guide por Hiyamoto. Não é endossado pela Riot Games e não reflete a opinião da Riot Games nem de ninguém envolvido oficialmente na produção ou gestão de League of Legends. League of Legends, Yasuo e as artes e ícones de runas são marcas e propriedade da Riot Games, Inc.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#topo" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+    <button class="lightbox__close" type="button" aria-label="Fechar">×</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+  </div>
+
+  <!-- ===================== ÍCONES (sprite SVG) ===================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-wind" viewBox="0 0 32 32"><path d="M3 11h15a4 4 0 1 0-4-4M3 17h22a4 4 0 1 1-4 4M3 23h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-dash" viewBox="0 0 32 32"><path d="M4 22l9-9M9 26l13-13M17 27l11-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 6l6 0 0 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wall" viewBox="0 0 32 32"><path d="M6 6c4 3 4 17 0 20M12 4c5 4 5 20 0 24M18 6c4 3 4 17 0 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M30 16h-6M27 13l-3 3 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-blade" viewBox="0 0 32 32"><path d="M26 4L11 19l2 2L28 6zM11 19l-3 3 2 2 3-3M8 22l-4 4 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-crack" viewBox="0 0 32 32"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 8l-3 6 5 2-3 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 32 32"><path d="M9 4h14l-2 24H11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 9l3 5-2 4 2 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 32 32"><path d="M16 27S4 20 4 11.5A6 6 0 0 1 16 9a6 6 0 0 1 12 2.5C28 20 16 27 16 27z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 15h4l2-3 3 6 2-3h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-target" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 2v6M16 24v6M2 16h6M24 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 32 32"><path d="M16 4l13 23H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 13v6M16 23v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- Dados → núcleo → componentes → efeitos → UI → página -->
+  <script src="js/data/guide-data.js" defer></script>
+  <script src="js/core/assets.js" defer></script>
+  <script src="js/components/tooltip.js" defer></script>
+  <script src="js/effects/wind-canvas.js" defer></script>
+  <script src="js/ui/navigation.js" defer></script>
+  <script src="js/ui/reveal.js" defer></script>
+  <script src="js/ui/lightbox.js" defer></script>
+  <script src="js/pages/guide.js" defer></script>
+</body>
+</html>
