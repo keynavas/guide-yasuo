@@ -111,4 +111,28 @@
     { name: "Aurelion Sol", key: "AurelionSol", tier: "tranquila", text: "Extremamente fácil, você vence. É só clicar para frente e matar." },
     { name: "Morgana", key: "Morgana", tier: "tranquila", text: "Muito fácil. Você cancela o Q e isso basta. O Escudo Negro dela não tira o dano, então é só clicar para frente e matar." }
   ];
+
+  /* Matchups do bot (conteúdo do Hiyamoto, com a escrita revisada). */
+  YG.data.matchupsBot = [
+    { name: "Vayne", key: "Vayne", tier: "mediana", text: "Não fique tomando os 3 stacks do W dela igual bobo e cuidado ao se aproximar dos terrenos. Guarde sua wall mais para o E dela ou para o R, caso ela ulte. Se estiver com os minions, aproveite." },
+    { name: "Ezreal", key: "Ezreal", tier: "tranquila", text: "Sem muito segredo: você cancela o Q e o W, então é só não ficar tomando o poke dele." },
+    { name: "Kalista", key: "Kalista", tier: "mediana", text: "Matchup um pouco desconfortável. Tente tradar sempre que estiver com a sua wall, porque ela se afasta e se aproxima com facilidade. Quando conseguir chegar perto, bata nela até matar ou para tirar um dano e sair." },
+    { name: "Caitlyn", key: "Caitlyn", tier: "mediana", text: "Cuidado com as traps. O Q, o E e o R dela você cancela, então é só não tomar o E que fica tranquilo." },
+    { name: "Miss Fortune", key: "MissFortune", tier: "tranquila", text: "Você cancela tudo dela. É só saber se posicionar durante a fase de rotas que você não vai ser punido." },
+    { name: "Kai'Sa", key: "Kaisa", tier: "mediana", text: "É um pouco delicado jogar contra, mas é vencível. Guarde seu W para o W dela, se possível, ou para o Q em trades curtas. De resto, você vence." },
+    { name: "Lucian", key: "Lucian", tier: "mediana", text: "Não fique tomando o Q igual bobo durante a fase de rotas e guarde seu W para quando ele for combar, principalmente quando usar o E. O W e o R dele também são canceláveis, então é tranquilo." },
+    { name: "Aphelios", key: "Aphelios", tier: "tranquila", text: "Só tome cuidado com a arma vermelha, a única que ultrapassa a wall. O resto das armas e o R são canceláveis, então é só jogar melhor." },
+    { name: "Smolder", key: "Smolder", tier: "tranquila", text: "Boneco de scale. Ele não faz nada se você conseguir freezar, e não ganha de você em trade nenhuma. É só usar bem o seu W." },
+    { name: "Jinx", key: "Jinx", tier: "tranquila", text: "Você deve vencer, porque tudo é cancelável. Não tome trap igual bobo e guarde seu W para o W dela, se possível." },
+    { name: "Twitch", key: "Twitch", tier: "tranquila", text: "Você cancela tudo com o W. Pode usar o seu W no W dele durante a trade para remover o slow, e aí ele não faz mais nada." },
+    { name: "Draven", key: "Draven", tier: "mediana", text: "Ele tem DPS alto, então tome cuidado com isso. Guarde seu W para quando usar o E para se aproximar ou sair da trade, mas, se for preciso, use durante a trade mesmo." },
+    { name: "Ashe", key: "Ashe", tier: "tranquila", text: "É só tradar: você cancela literalmente tudo dela." },
+    { name: "Tristana", key: "Tristana", tier: "tranquila", text: "Guarde seu W para a bomba não estourar. Você também cancela o pulo dela. É vencível." },
+    { name: "Sivir", key: "Sivir", tier: "mediana", text: "É chato. Cuidado ao ficar perto das waves no early e priorize guardar o tornado durante as trades para ela gastar o escudo." },
+    { name: "Xayah", key: "Xayah", tier: "mediana", text: "Fique atento às penas acumuladas. Se você cancelar a volta das penas ou o R, fica tranquilo. De resto, pode usar o W durante as trades também." },
+    { name: "Zeri", key: "Zeri", tier: "tranquila", text: "Ela não faz nada contra você. É só usar o W durante as trades e ficar atento quando ela for ultar. Usando bem o seu W, você deve vencer." },
+    { name: "Varus", key: "Varus", tier: "mediana", text: "É uma matchup delicada, mas você trada com ele. Use o W geralmente para o Q dele, sempre. Pode usar para o R, mas, se tomar o Q, use a wall sempre por causa dele." },
+    { name: "Jhin", key: "Jhin", tier: "tranquila", text: "Padrão. O boneco dele é muito ruim contra você: se conseguir se aproximar, é só bater nele. Use seu W para cancelar o stun ou, geralmente, o quarto tiro. O R também é cancelável, então é isso. 4!" },
+    { name: "Kog'Maw", key: "KogMaw", tier: "mediana", text: "O boneco é um pouquinho chato. Use o seu W durante as trades, principalmente para o E ou o Q dele. De resto, é só desviar do R." }
+  ];
 })((window.YG = window.YG || {}));
