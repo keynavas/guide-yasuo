@@ -44,8 +44,12 @@
         return a.name.localeCompare(b.name, "pt-BR", { sensitivity: "base" });
       });
     };
-    const lanes = { top: sortAZ(YG.data.matchups), mid: sortAZ(YG.data.matchupsMid || []) };
-    let lane = location.hash === "#mid" ? "mid" : "top";
+    const lanes = {
+      top: sortAZ(YG.data.matchups),
+      mid: sortAZ(YG.data.matchupsMid || []),
+      bot: sortAZ(YG.data.matchupsBot || [])
+    };
+    let lane = lanes[location.hash.slice(1)] ? location.hash.slice(1) : "top";
     let data = lanes[lane];
     let tier = "all";
 
@@ -92,7 +96,8 @@
       t.addEventListener("click", function () { setLane(t.dataset.lane, true); render(); });
       t.addEventListener("keydown", function (e) {
         if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-        const next = laneTabs[(i + 1) % laneTabs.length];
+        const step = e.key === "ArrowRight" ? 1 : -1;
+        const next = laneTabs[(i + step + laneTabs.length) % laneTabs.length];
         next.focus(); setLane(next.dataset.lane, true); render();
       });
     });
