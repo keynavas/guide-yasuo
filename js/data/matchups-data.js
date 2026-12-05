@@ -27,7 +27,7 @@
     { name: "Mordekaiser", key: "Mordekaiser", tier: "mediana", text: "Desvie ou baite Q/E, faça trades curtas e tenha MUITO cuidado com o seu posicionamento pós-6." },
     { name: "Garen", key: "Garen", tier: "mediana", text: "Lane chata, mas jogável. Com bom spacing e cancelando o Q dele já está ótimo. Use os minions para não tomar o dano do E." },
     { name: "Aatrox", key: "Aatrox", tier: "mediana", text: "Jogável se você evitar o dano do Q, ou ao menos não tomar a ponta. Você cancela o W e o E dele é previsível." },
-    { name: "Kennen", key: "Kennen", tier: "tranquila", text: "Pode começar de E e upar o E para ir e voltar. Evite tomar muito poke e cancele o Q. Pressionar contra ele não é muito recomendado." },
+    { name: "Kennen", key: "Kennen", tier: "mediana", text: "Pode começar de E e upar o E para ir e voltar. Evite tomar muito poke e cancele o Q. Pressionar contra ele não é muito recomendado." },
     { name: "Quinn", key: "Quinn", tier: "tranquila", text: "Muito fácil. Evite o poke nos níveis 1 e 2; do 3 em diante já dá para jogar. Não pressione o tempo todo, faça freeze sempre que possível. Você cancela o cegar e os ataques básicos." },
     { name: "Ornn", key: "Ornn", tier: "tranquila", text: "Muito tranquilo. Você cancela o Q e a ult; só não tome W/E à toa e evite ficar perto de terrenos." },
     { name: "Dr. Mundo", key: "DrMundo", tier: "tranquila", text: "Você cancela o Q dele, então no geral é só desviar. Você deve vencer." },
@@ -36,7 +36,7 @@
     { name: "Gnar", key: "Gnar", tier: "tranquila", text: "Muito tranquila: você cancela o AA e o Q (ida e volta). Cuidado com o Mega Gnar: nessa forma, desvie ou cancele o Q e evite o stun. O pulo dá para evitar se houver atalhos para surfar. Atenção ao pressionar." },
     { name: "Jax", key: "Jax", tier: "dificil", text: "Muito perigoso: trade longa você não vence. Dá para sair do E dele usando seu E nele no corpo a corpo, e quando ele for usar o Q é uma boa hora para o E. Mal posicionado ou errando, você morre, principalmente pós-6." },
     { name: "Gwen", key: "Gwen", tier: "skill", text: "Evite o Q dela, principalmente carregado, e dá para tradar de boa. Você cancela a ult, então é jogável." },
-    { name: "Nasus", key: "Nasus", tier: "tranquila", text: "Priorize freezar e punir ao máximo para ele não stackar, porque o boneco é full scale. Na trade no early você vence; pós-6 complica." },
+    { name: "Nasus", key: "Nasus", tier: "mediana", text: "Priorize freezar e punir ao máximo para ele não stackar, porque o boneco é full scale. Na trade no early você vence; pós-6 complica." },
     { name: "Fiora", key: "Fiora", tier: "skill", text: "Difícil e de dedo. Evite tomar os Q com a marca. Você cancela o W dela e pode ficar perto da parede para ela não estourar todas as marcas." },
     { name: "K'Sante", key: "KSante", tier: "mediana", text: "Desvie ou baite o Q, o E/Q e o W, e você pode tradar. Pós-6, mais atenção." },
     { name: "Sion", key: "Sion", tier: "tranquila", text: "Evite o Q e trade com ele." },
@@ -59,11 +59,11 @@
     { name: "Tryndamere", key: "Tryndamere", tier: "dificil", text: "Difícil. Não tome o E à toa e cuide do posicionamento. Use bem o seu E e pokeie sem tomar dano. Pós-6, muito cuidado: priorize trades curtas ou faça ele gastar a ult." },
     { name: "Poppy", key: "Poppy", tier: "dificil", text: "Desconfortável, mas vencível se você não ficar perto de paredes e não usar o E à toa." },
     { name: "Wukong", key: "MonkeyKing", tier: "tranquila", text: "Você vence trade curta e longa com tranquilidade." },
-    { name: "Yorick", key: "Yorick", tier: "tranquila", text: "Você vence, mas cuidado com o E e com a Donzela (R). Puna ao máximo antes do 6: em trade longa com a Donzela, a chance dele vencer é maior." },
+    { name: "Yorick", key: "Yorick", tier: "mediana", text: "Você vence, mas cuidado com o E e com a Donzela (R). Puna ao máximo antes do 6: em trade longa com a Donzela, a chance dele vencer é maior." },
     { name: "Tahm Kench", key: "TahmKench", tier: "tranquila", text: "Você vence. Não tome o Q à toa (dá para cancelar) e cuidado perto da torre pós-6." },
     { name: "Kled", key: "Kled", tier: "mediana", text: "Não tome o Q, seu W cancela. Se ele estiver sem o calango, fique atento se vai voltar ou não: isso pode decidir a lane." },
     { name: "Ambessa", key: "Ambessa", tier: "skill", text: "Tipo uma Riven, só que mais tranquila. Desvie ou baite a ult, baite os Q e desvie do Q2." },
-    { name: "Urgot", key: "Urgot", tier: "tranquila", text: "Não tome o E. Você cancela o W dele com o seu W, desvia fácil do Q e cancela a ult. Sem tomar o E, trade curta ou longa você provavelmente vence." },
+    { name: "Urgot", key: "Urgot", tier: "mediana", text: "Não tome o E. Você cancela o W dele com o seu W, desvia fácil do Q e cancela a ult. Sem tomar o E, trade curta ou longa você provavelmente vence." },
     { name: "Warwick", key: "Warwick", tier: "mediana", text: "Puna e não deixe ele se aproximar para ficar dando Q. Não encurte a distância e, no corpo a corpo, não tome o fear. Pós-6, muito cuidado." }
   ];
 
