@@ -1,0 +1,11 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Cópias locais baixadas pelos scripts (opcional)
+assets/img/perk-images/

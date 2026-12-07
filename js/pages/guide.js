@@ -32,16 +32,40 @@
     const b = YG.data.build;
     const intro = document.getElementById("build-intro");
     if (intro) intro.textContent = b.intro;
-    mount("#build-groups", b.groups.map(C.BuildGroup).join(""));
+    let n = 0;
+    mount("#build-groups", b.groups.map(function (g, i) {
+      return C.BuildGroup(g, i, g.numbered === false ? null : ++n);
+    }).join(""));
     mount("#unused-items", b.unused.items.map(C.ItemCard).join(""));
     const note = document.getElementById("unused-items-note");
     if (note) note.textContent = b.unused.note;
-    mount("#phases", b.phases.map(C.Phase).join(""));
+  }
+
+  function renderConditions() {
+    if (!YG.data || !YG.data.conditions || !document.getElementById("phases")) return;
+    mount("#phases", YG.data.conditions.map(C.PhaseCard).join(""));
+  }
+
+  function renderCombos() {
+    const box = document.getElementById("combo-list");
+    if (!YG.data || !YG.data.combos || !box) return;
+    box.innerHTML = YG.data.combos.map(YG.components.ComboCard).join("");
+
+    /* Movimento reduzido: o vídeo não toca sozinho, ganha controles. */
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      box.querySelectorAll("video").forEach(function (v) {
+        v.removeAttribute("autoplay");
+        v.pause();
+        v.controls = true;
+      });
+    }
   }
 
   function init() {
     renderRunes();
     renderBuild();
+    renderConditions();
+    renderCombos();
     YG.assets.watch(document);
     if (C && C.Tooltip) C.Tooltip.init();
     YG.ui.navigation.init();

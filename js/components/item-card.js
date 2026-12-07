@@ -18,29 +18,20 @@
       </li>`;
   }
 
-  function BuildGroup(group, index) {
+  /* num: número exibido no bloco (null = bloco sem número, como as botas). */
+  function BuildGroup(group, index, num) {
     return `
       <article class="build-group glass reveal" style="--d:${index * 70}ms">
         <header class="build-group__head">
-          <span class="build-group__num" aria-hidden="true">${index + 1}</span>
+          ${num ? `<span class="build-group__num" aria-hidden="true">${num}</span>` : ""}
           <h3 class="build-group__title">${YG.esc(group.title)}</h3>
         </header>
         <ul class="build-group__list">${group.items.map(ItemCard).join("")}</ul>
       </article>`;
   }
 
-  function Phase(p, index) {
-    return `
-      <li class="phase glass reveal" style="--d:${index * 90}ms">
-        <span class="phase__step">Fase ${index + 1}</span>
-        <h4 class="phase__name">${YG.esc(p.name)}</h4>
-        <p class="phase__text">${YG.esc(p.text)}</p>
-        <p class="phase__tip"><span class="live-dot" aria-hidden="true"></span>${YG.esc(p.tip)}</p>
-      </li>`;
-  }
 
   YG.components = YG.components || {};
   YG.components.ItemCard = ItemCard;
   YG.components.BuildGroup = BuildGroup;
-  YG.components.Phase = Phase;
 })((window.YG = window.YG || {}));

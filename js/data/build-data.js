@@ -3,6 +3,7 @@
    Ícones: oficiais da Riot (Data Dragon 16.23.1), salvos em assets/img/itens/.
    Nomes: versão oficial em português (BR), conferida no item.json pt_BR.
    status: principal | alternativa | situacional | nao-utilizo
+   numbered: false deixa o bloco sem número (a contagem começa no primeiro item)
    ========================================================================== */
 (function (YG) {
   "use strict";
@@ -15,14 +16,21 @@
     intro: "A build do Yasuo varia muito e tem bastante de preferência. Aqui vai, resumido, o que funciona melhor em cada situação e o que eu costumo fazer.",
     groups: [
       {
-        title: "Botas",
+        title: "Bota de ataque",
+        numbered: false,
         items: [
-          { name: "Grevas do Berserker", icon: item(3006), status: "principal", badge: "Minha preferência",
-            text: "EU vou de bota de velocidade de ataque porque gosto e estou muito acostumado. Nem sempre é a essencial, mas dá para fazer." },
-          { name: "Botas Galvanizadas de Aço", icon: item(3047), status: "alternativa", badge: "Superior",
-            text: "A bota defensiva é superior à de velocidade de ataque." },
-          { name: "Passos de Mercúrio", icon: item(3111), status: "alternativa", badge: "Superior",
-            text: "A bota de resistência mágica também é superior à de velocidade de ataque." }
+          { name: "Grevas do Berserker", icon: item(3006), status: "principal", badge: "Bota de 1º item",
+            text: "EU vou de bota de velocidade de ataque porque gosto e estou muito acostumado. Nem sempre é a essencial, mas dá para fazer. Se for fazer bota de primeiro item, vá de Grevas do Berserker." }
+        ]
+      },
+      {
+        title: "Botas defensivas",
+        numbered: false,
+        items: [
+          { name: "Botas Galvanizadas de Aço", icon: item(3047), status: "alternativa", badge: "2º ou 3º item",
+            text: "A bota defensiva é superior à de velocidade de ataque. Faça de segundo ou terceiro item, nunca de primeiro: você perde muito potencial de dano e de velocidade de ataque." },
+          { name: "Passos de Mercúrio", icon: item(3111), status: "alternativa", badge: "2º ou 3º item",
+            text: "A bota de resistência mágica também é superior à de velocidade de ataque. Faça de segundo ou terceiro item, nunca de primeiro: você perde muito potencial de dano e de velocidade de ataque." }
         ]
       },
       {
@@ -73,11 +81,6 @@
         { name: "Mandíbula de Malmortius", icon: item(3156), status: "nao-utilizo", badge: "Não faço" },
         { name: "Sedenta por Sangue", icon: item(3072), status: "nao-utilizo", badge: "Não faço" }
       ]
-    },
-    phases: [
-      { name: "Early game", text: "Você depende mais do seu dedo: tem que saber clicar para frente. O importante é sobreviver até o spike do primeiro item, que é quando você começa a dar trabalho.", tip: "Priorize o CS, sempre." },
-      { name: "Mid game", text: "Aqui muita gente cai pelo macro, e o micro já não pesa tanto. Saiba quando pressionar a side e quando não.", tip: "Priorize o CS, sempre." },
-      { name: "Late game", text: "O Yasuo escala muito e é muito forte no late. Saiba quando jogar com o time e se posicionar: você está forte e pode decidir o jogo.", tip: "Priorize o CS, sempre." }
-    ]
+    }
   };
 })((window.YG = window.YG || {}));
