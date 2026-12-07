@@ -58,7 +58,7 @@ joga e quer ajustar runas, itens e a forma de jogar cada lane.
 
 - **Conteúdo:** Hiyamoto. Todas as runas, itens, explicações e matchups são
   dele.
-- **Site:** desenvolvido por [onavas.dev](https://onavas.dev).
+- **Site:** desenvolvido por [onavas.dev](https://www.instagram.com/onavas.dev/).
 
 ---
 
